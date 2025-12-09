@@ -1,0 +1,30 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-image: url("background.jpg");
+  background-size: cover;        
+  background-position: center;    
+  background-repeat: no-repeat;
+  background-attachment: fixed;    
+}
+table {
+  border: none;
+}
+
+th, td {
+  border: none;
+}
+.menu a:link,
+.menu a:visited,
+.menu a:hover,
+.menu a:active {
+    color: white;
+}
+.center-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
